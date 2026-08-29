@@ -1,0 +1,24 @@
+# Kattaqo'rg'on Avtomaktab
+
+> Haydovchilik guvohnomasiga tayyorlash bo'yicha Kattaqo'rg'on avtomaktab — A, B, C, D, BE, CE va DE toifalari, avtotest va avtodrom mashg'ulotlari.
+
+## Asosiy ma'lumot
+- Rasmiy sayt: https://kattaqorgon.autodrive.uz/
+- Aloqa telefoni: +998 99 335 30 10
+- Instagram: https://www.instagram.com/kattakurgan_avtomaktab/
+- Manzil: Kattaqo'rg'on, Samarqand viloyati, O'zbekiston
+
+## Xizmatlar (haydovchilik toifalari)
+- A toifa — mototransport
+- B toifa — yengil avtomobil
+- C toifa — yuk avtomobili
+- D toifa — avtobus
+- BE toifa — yengil avtomobil + tirkama
+- CE toifa — yuk avtomobili + tirkama
+- DE toifa — avtobus + tirkama
+
+## Sahifa bo'limlari
+- Kategoriyalar: https://kattaqorgon.autodrive.uz/#kurslar
+- Tayyorgarlik jarayoni: https://kattaqorgon.autodrive.uz/#jarayon
+- Imtihon tayyorgarligi: https://kattaqorgon.autodrive.uz/#testlar
+- Savollar (FAQ): https://kattaqorgon.autodrive.uz/#aloqa

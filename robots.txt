@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kattaqorgon.autodrive.uz/sitemap.xml
