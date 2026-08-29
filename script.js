@@ -83,4 +83,21 @@
       if (answer) answer.hidden = expanded;
     });
   });
+
+  // GSAP keeps the entrance motion subtle and fully removable for reduced-motion users.
+  const revealItems = document.querySelectorAll('.reveal-item');
+  if (window.gsap && revealItems.length) {
+    const media = gsap.matchMedia();
+    media.add({ motionOK: '(prefers-reduced-motion: no-preference)' }, ({ conditions }) => {
+      if (!conditions.motionOK) return;
+      gsap.from(revealItems, {
+        y: 22,
+        autoAlpha: 0,
+        duration: 0.55,
+        ease: 'power2.out',
+        stagger: 0.08,
+        clearProps: 'transform,opacity,visibility'
+      });
+    });
+  }
 })();
